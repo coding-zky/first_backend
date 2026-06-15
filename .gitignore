@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+*.mv.db
+*.trace.db
+logs/
+.idea/
+*.iml
